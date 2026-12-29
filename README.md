@@ -1,7 +1,7 @@
 # HTB Writeups & Security Notes
 
-Hi, I'm JH! currently working through Hack The Box (CJCA / CPTS paths) and starting an
-MSc in Cyber Security with AI in September 2026. This repo is where I document machines I've solved,
+Hi, I'm JH! I hold the Hack The Box CJCA certification, and I'm working towards CPTS while
+studying for an MSc in Cyber Security with AI. This repo is where I document machines I've solved,
 small tools I've built to solve problems I ran into along the way, and notes connecting offensive
 techniques to how a defender would actually detect them.
 
@@ -14,9 +14,12 @@ techniques to how a defender would actually detect them.
   manually (e.g. JNDI listener setup, SMB mount helpers).
 - **`bash-practice/`** | Solutions and debugging notes from HTB Academy bash scripting exercises.
 
+## Completed
+
+- [x] HTB CJCA certification (October 2026)
+
 ## In progress
 
-- [ ] HTB CJCA path
 - [ ] HTB CPTS path
 - [ ] HTB AI Red Teamer path
 - [ ] MSc Cyber Security with AI
